@@ -91,9 +91,13 @@ My interests include building machine learning models, exploring deep learning a
 
 ### AI, Data Science & Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=sklearn,streamlit,git,github,vscode" />
+<p align="left">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="40"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="40"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="40"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" height="40"/>
 </p>
+
 
 ### Design Tools
 
