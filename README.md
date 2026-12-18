@@ -92,7 +92,7 @@ My interests include building machine learning models, exploring deep learning a
 ### AI, Data Science & Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,streamlit,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=sklearn,streamlit,git,github,vscode" />
 </p>
 
 ### Design Tools
