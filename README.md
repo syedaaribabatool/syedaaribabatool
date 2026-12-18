@@ -1,16 +1,17 @@
-## Hi there 👋
-
-<!--
-**syedaaribabatool/syedaaribabatool** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi, I'm Ariba! 👋
+Data Science Student | Software Engineering Graduate
+👩‍💻 About Me
+- 🎓 Master's student in Data Science.
+- 💻 Background in Software Engineering.
+- 🧠 Interested in Machine Learning, Deep Learning and NLP.
+- 🎨 Passionate about UI/UX Design.
+- 🔬 Exploring research and AI-based solutions.
+🛠️ Technical Skills
+Python · C++ · Java · SQL · Machine Learning · NLP · Deep Learning · Figma
+🚀 Featured Projects
+- NLP and Sentiment Analysis
+- Deep Learning Research Projects
+- AI-powered Applications
+- UI/UX Design Projects
+🤝 Connect With Me
+LinkedIn · Email
